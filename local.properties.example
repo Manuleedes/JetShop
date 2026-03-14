@@ -1,0 +1,10 @@
+## This file must *NOT* be checked into Version Control Systems.
+## Copy this file to local.properties and fill in your real values.
+#
+# Location of the SDK. This is only used by Gradle.
+sdk.dir=/path/to/your/Android/Sdk
+
+# API Keys – replace with your actual keys
+STRIPE_PUBLISHABLE_KEY=pk_test_REPLACE_ME
+BASE_URL=http://10.0.2.2:8080/
+GOOGLE_MAPS_API_KEY=YOUR_GOOGLE_MAPS_API_KEY
